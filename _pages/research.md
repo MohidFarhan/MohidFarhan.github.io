@@ -16,7 +16,7 @@ My research sits at the intersection of **particle physics and cosmology**, focu
 
 ### 1. Interacting Dark Energy
 
-I study models where dark matter and dark energy exchange energy or momentum through symmetry-protected portals. In particular, I have shown that **pure momentum exchange**, with no background energy transfer, can arise naturally from a pseudo-Nambu-Goldstone-boson dark energy sector coupled to an inert scalar doublet, and that such models possess an *intrinsic limit* on their suppression of the clustering amplitude $ \sigma_8 $. This provides a theoretically controlled benchmark for interacting dark energy scenarios.
+I study models where dark matter and dark energy exchange energy or momentum through symmetry-protected portals. In particular, I have shown that **pure momentum exchange**, with no background energy transfer, can arise naturally from a pseudo-Nambu-Goldstone-boson dark energy sector coupled to an inert scalar doublet, and that such models possess an *intrinsic limit* on their suppression of the clustering amplitude $ \sigma_8 $. Extending this to a systematic no-go analysis of symmetry-protected scalar portals (quartic, trilinear, and derivative), I established that no single-mediator scalar portal simultaneously preserves technical naturalness and resolves the $ S_8 $ tension. More recently, I have broadened this framework to include **dark sector–neutrino momentum exchange** alongside radiative neutrino mass generation via the scotogenic seesaw mechanism, demonstrating that dark matter–neutrino couplings break the degeneracy with total neutrino mass and produce distinctive CMB lensing enhancements testable with CMB-S4.
 
 ### 2. Layered Dark Sectors and the $ S_8 $ Tension
 
@@ -39,4 +39,4 @@ I work extensively with linear cosmological perturbation theory, including the d
 
 ## Current Directions
 
-My current work extends the LDS-SF framework to a **mediator-mass hierarchy** for dark-sector self-interactions (contact, Rutherford, and Yukawa regimes), and investigates how **momentum-exchange-only** dark-sector interactions imprint on CMB lensing and large-scale structure. A longer-term goal is to build a complete multi-component dark-sector phenomenology that connects particle-physics models to cosmological observables in a controlled, data-driven way.
+My current work extends the LDS-SF framework to a **mediator-mass hierarchy** for dark-sector self-interactions (contact, Rutherford, and Yukawa regimes), and investigates how **multi-channel momentum exchange** across dark matter, dark energy, and active neutrinos imprints on CMB lensing and large-scale structure. A longer-term goal is to build a complete multi-component dark-sector phenomenology that connects particle-physics models to cosmological observables in a controlled, data-driven way.

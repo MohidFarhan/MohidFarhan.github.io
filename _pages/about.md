@@ -28,7 +28,7 @@ latest_posts:
 
 I am a President's Gold Medal-winning physicist working at the intersection of **particle physics, cosmology, and dark-sector phenomenology**. My research focuses on interacting dark energy, dark matter-dark energy momentum exchange, self-interacting dark matter, extensions of the Standard Model and effects of dark sector interactions on cosmological observables, such as large scale structure, structure formation and growth, along with CMB and lensing patterns.
 
-I have authored **peer-reviewed publications in *Physica Scripta*** and have several manuscripts under review in leading journals including *JCAP*, *MNRAS*, *EPJC*, and *Chinese Physics C*. My work has been recognized with the University of Queensland Graduate School Scholarship (UQGSs/RTP) and a Direct PhD Award from KFUPM.
+I have authored **peer-reviewed publications in *Physica Scripta* and *European Physical Journal C*** and have several manuscripts under review in leading journals including *JCAP*, *MNRAS*, *EPJC*, and *PRD*. My work has been recognized with the University of Queensland Graduate School Scholarship (UQGSS/RTP) and a Direct PhD Award from King Fahd University of Petroleum and Minerals (KFUPM).
 
 I am currently an **ad-hoc reviewer for *Physica D: Nonlinear Phenomena*** (Elsevier).
 
