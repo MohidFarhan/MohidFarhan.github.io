@@ -1,6 +1,6 @@
 ---
 layout: post
-title: First Q1 Journal Publication: The Impossible Triangle in EPJC
+title: "First Q1 Journal Publication: The Impossible Triangle in EPJC"
 date: 2026-11-23 10:00:00
 inline: false
 related_posts: false
